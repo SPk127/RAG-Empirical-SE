@@ -1,0 +1,7 @@
+technic_type,technic_name,file_name,num_problems,score
+pre_processors,querytrans,pass@1_trsdetail_qwen25_1_1.jsonl,52,22.0430
+pre_processors,querytrans,pass@1_trsdetail_qwen25_3_1.jsonl,52,22.0430
+pre_processors,querytrans,pass@1_trsdetail_qwen25_5_1.jsonl,52,20.9677
+pre_processors,querytrans,pass@1_trssimple_qwen25_1_1.jsonl,52,25.2688
+pre_processors,querytrans,pass@1_trssimple_qwen25_3_1.jsonl,52,25.8065
+pre_processors,querytrans,pass@1_trssimple_qwen25_5_1.jsonl,52,25.8065

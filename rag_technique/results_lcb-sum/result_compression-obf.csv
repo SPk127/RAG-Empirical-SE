@@ -1,0 +1,17 @@
+technic_type,technic_name,file_name,num_samples,parsing_errors,bleu,rougeL,semantic_sim
+post_processors,compression,ans_llmlingua2_qwen25_16000_1.jsonl,100,0,0.0108,8.6041,78.0328
+post_processors,compression,ans_llmlingua2_qwen25_2000_1.jsonl,100,0,0.0706,11.3657,78.9073
+post_processors,compression,ans_llmlingua2_qwen25_4000_1.jsonl,100,0,0.0767,11.6193,78.6502
+post_processors,compression,ans_llmlingua2_qwen25_8000_1.jsonl,100,0,0.0714,10.7979,78.3748
+post_processors,compression,ans_recomp-bge-reranker_qwen25_10_1.jsonl,100,0,0.059,11.2757,78.5546
+post_processors,compression,ans_recomp-bge-reranker_qwen25_20_1.jsonl,100,0,0.0569,11.1788,78.6698
+post_processors,compression,ans_recomp-bge-reranker_qwen25_40_1.jsonl,100,0,0.0491,10.9248,78.1817
+post_processors,compression,ans_recomp-bge-reranker_qwen25_80_1.jsonl,100,0,0.0472,10.7905,78.3391
+post_processors,compression,ans_recomp-gte_qwen25_10_1.jsonl,100,0,0.0567,11.0194,78.0197
+post_processors,compression,ans_recomp-gte_qwen25_20_1.jsonl,100,0,0.06,11.3742,78.5466
+post_processors,compression,ans_recomp-gte_qwen25_40_1.jsonl,100,0,0.0566,11.072,78.3425
+post_processors,compression,ans_recomp-gte_qwen25_80_1.jsonl,100,0,0.0617,11.2307,78.5559
+post_processors,compression,ans_recomp-sfr_qwen25_10_1.jsonl,100,0,0.0715,11.292,78.1263
+post_processors,compression,ans_recomp-sfr_qwen25_20_1.jsonl,100,0,0.0436,11.0883,78.3578
+post_processors,compression,ans_recomp-sfr_qwen25_40_1.jsonl,100,0,0.0617,11.1989,78.4258
+post_processors,compression,ans_recomp-sfr_qwen25_80_1.jsonl,100,0,0.0667,11.3142,78.4271

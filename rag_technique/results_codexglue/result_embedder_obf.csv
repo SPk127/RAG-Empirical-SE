@@ -1,0 +1,11 @@
+technic_type,technic_name,file_name,num_samples,parsing_errors,bleu,rougeL,semantic_sim
+embedding_models,sfr,ans_simple_qwen25_3_1.jsonl,98,0,0.0052,9.3965,79.8477
+embedding_models,gte,ans_simple_qwen25_3_1.jsonl,98,0,0.0052,9.1977,79.7086
+embedding_models,granite,ans_simple_qwen25_3_1.jsonl,98,0,0.0059,9.4994,80.3622
+embedding_models,bge,ans_simple_qwen25_3_1.jsonl,98,0,0.0053,9.3743,79.5752
+embedding_models,jina,ans_simple_qwen25_3_1.jsonl,98,0,0.0057,9.555,79.8458
+embedding_models,e5,ans_simple_qwen25_3_1.jsonl,98,0,0.0083,9.5378,79.897
+embedding_models,no_embedder,ans_simple_qwen25_0_1.jsonl,98,0,0.0067,9.4463,80.3432
+embedding_models,no_embedder,ans_simple_qwen25_g1_1.jsonl,98,0,0.0046,15.5657,88.152
+embedding_models,bm25,ans_simple_qwen25_3_1.jsonl,98,0,0.0036,9.0451,80.0067
+embedding_models,rag_hybrid,ans_simple_qwen25_3_1.jsonl,98,0,0.0044,9.3246,80.3247

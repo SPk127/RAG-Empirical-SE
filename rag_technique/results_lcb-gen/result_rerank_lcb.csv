@@ -1,0 +1,7 @@
+technic_type,technic_name,file_name,num_problems,score,pass_rate
+post_processors,reranker,pass@1_bge_reranker_on_bge_qwen25_3_1.jsonl,100,16.5761,
+post_processors,reranker,pass@1_bge_reranker_on_bm25_qwen25_3_1.jsonl,100,16.5761,
+post_processors,reranker,pass@1_bge_reranker_on_gte_qwen25_3_1.jsonl,100,17.6630,
+post_processors,reranker,pass@1_qwen_reranker_on_bge_qwen25_3_1.jsonl,100,16.0326,
+post_processors,reranker,pass@1_qwen_reranker_on_bm25_qwen25_3_1.jsonl,100,17.1196,
+post_processors,reranker,pass@1_qwen_reranker_on_gte_qwen25_3_1.jsonl,100,17.1196,

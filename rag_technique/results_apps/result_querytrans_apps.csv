@@ -1,0 +1,13 @@
+technic_type,technic_name,file_name,num_problems,score
+pre_processors,querytrans,pass@1_golden_qwen25_1_1.jsonl,300,33.5421
+pre_processors,querytrans,pass@1_golden_qwen25_3_1.jsonl,299,31.4514
+pre_processors,querytrans,pass@1_golden_qwen25_5_1.jsonl,299,32.2695
+pre_processors,querytrans,pass@1_original_qwen25_1_1.jsonl,299,37.7235
+pre_processors,querytrans,pass@1_original_qwen25_3_1.jsonl,299,38.3598
+pre_processors,querytrans,pass@1_original_qwen25_5_1.jsonl,299,36.8145
+pre_processors,querytrans,pass@1_trsdetail_qwen25_1_1.jsonl,299,29.8152
+pre_processors,querytrans,pass@1_trsdetail_qwen25_3_1.jsonl,300,33.7239
+pre_processors,querytrans,pass@1_trsdetail_qwen25_5_1.jsonl,300,31.9059
+pre_processors,querytrans,pass@1_trssimple_qwen25_1_1.jsonl,300,27.6336
+pre_processors,querytrans,pass@1_trssimple_qwen25_3_1.jsonl,299,27.9063
+pre_processors,querytrans,pass@1_trssimple_qwen25_5_1.jsonl,300,29.8152

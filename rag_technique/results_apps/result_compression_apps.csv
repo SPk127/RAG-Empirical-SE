@@ -1,0 +1,17 @@
+technic_type,technic_name,file_name,num_problems,score
+post_processors,compression,pass@1_llmlingua2_qwen25_16000_1.jsonl,299,34.1784
+post_processors,compression,pass@1_llmlingua2_qwen25_2000_1.jsonl,300,19.7253
+post_processors,compression,pass@1_llmlingua2_qwen25_4000_1.jsonl,300,19.7253
+post_processors,compression,pass@1_llmlingua2_qwen25_8000_1.jsonl,299,28.7244
+post_processors,compression,pass@1_recomp-bge-reranker_qwen25_10_1.jsonl,300,25.2702
+post_processors,compression,pass@1_recomp-bge-reranker_qwen25_20_1.jsonl,300,26.6337
+post_processors,compression,pass@1_recomp-bge-reranker_qwen25_40_1.jsonl,300,32.1786
+post_processors,compression,pass@1_recomp-bge-reranker_qwen25_80_1.jsonl,300,33.8148
+post_processors,compression,pass@1_recomp-gte_qwen25_10_1.jsonl,300,25.3611
+post_processors,compression,pass@1_recomp-gte_qwen25_20_1.jsonl,300,30.3606
+post_processors,compression,pass@1_recomp-gte_qwen25_40_1.jsonl,299,32.3604
+post_processors,compression,pass@1_recomp-gte_qwen25_80_1.jsonl,300,31.9968
+post_processors,compression,pass@1_recomp-sfr_qwen25_10_1.jsonl,300,33.1785
+post_processors,compression,pass@1_recomp-sfr_qwen25_20_1.jsonl,299,34.8147
+post_processors,compression,pass@1_recomp-sfr_qwen25_40_1.jsonl,300,35.2692
+post_processors,compression,pass@1_recomp-sfr_qwen25_80_1.jsonl,299,34.1784

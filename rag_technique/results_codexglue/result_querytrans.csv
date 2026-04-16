@@ -1,0 +1,13 @@
+technic_type,technic_name,file_name,num_samples,parsing_errors,bleu,rougeL,semantic_sim
+pre_processors,querytrans,ans_golden_qwen25_1_1.jsonl,100,0,0.0098,15.0317,87.8214
+pre_processors,querytrans,ans_golden_qwen25_3_1.jsonl,100,0,0.0087,14.7512,87.7066
+pre_processors,querytrans,ans_golden_qwen25_5_1.jsonl,94,0,0.0098,14.7736,87.613
+pre_processors,querytrans,ans_original_qwen25_1_1.jsonl,100,0,0.0103,14.9074,87.7801
+pre_processors,querytrans,ans_original_qwen25_3_1.jsonl,100,0,0.0103,14.7497,87.7539
+pre_processors,querytrans,ans_original_qwen25_5_1.jsonl,96,0,0.0126,15.1711,87.7799
+pre_processors,querytrans,ans_trsdetail_qwen25_1_1.jsonl,100,0,0.0074,14.6753,87.7592
+pre_processors,querytrans,ans_trsdetail_qwen25_3_1.jsonl,100,0,0.0084,14.9955,87.8378
+pre_processors,querytrans,ans_trsdetail_qwen25_5_1.jsonl,98,0,0.0103,15.1239,87.8828
+pre_processors,querytrans,ans_trssimple_qwen25_1_1.jsonl,100,0,0.0086,14.8668,87.5635
+pre_processors,querytrans,ans_trssimple_qwen25_3_1.jsonl,100,0,0.0092,14.7088,87.7795
+pre_processors,querytrans,ans_trssimple_qwen25_5_1.jsonl,99,0,0.0088,14.9507,87.7721

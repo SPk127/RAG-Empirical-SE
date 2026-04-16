@@ -1,0 +1,7 @@
+group_name,introductory,interview,competition,total
+embedder,1573,793,845,3211
+generator,1475,901,709,3085
+querytrans,673,310,343,1326
+rerank,950,411,492,1853
+compression,982,368,364,1714
+TOTAL,5653,2783,2753,11189

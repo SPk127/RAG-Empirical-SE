@@ -1,0 +1,7 @@
+group_name,easy,medium,hard,total
+embedder,280,53,43,376
+generator,297,120,149,566
+querytrans,163,40,49,252
+rerank,133,19,6,158
+compression,374,81,30,485
+TOTAL,1247,313,277,1837

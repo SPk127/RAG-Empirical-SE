@@ -1,0 +1,13 @@
+technic_type,technic_name,file_name,num_samples,codebleu,pass_rate_weighted_avg,pass_rate_Variable_Misuse,pass_rate_Condition_Error,pass_rate_Computation_Error,pass_rate_Index/Range_Error
+embedding_models,sfr,corrected_simple_qwen25_3_1.jsonl,100,0.8204,54.89,57.69%,72.00%,46.43%,52.38%
+embedding_models,gte,corrected_simple_qwen25_1_1.jsonl,100,0.8157,48.37,53.85%,52.00%,39.29%,57.14%
+embedding_models,gte,corrected_simple_qwen25_3_1.jsonl,100,0.8134,52.17,65.38%,52.00%,50.00%,52.38%
+embedding_models,gte,corrected_simple_qwen25_5_1.jsonl,100,0.8282,54.62,61.54%,68.00%,50.00%,47.62%
+embedding_models,granite,corrected_simple_qwen25_3_1.jsonl,100,0.8217,56.79,65.38%,68.00%,46.43%,52.38%
+embedding_models,bge,corrected_simple_qwen25_3_1.jsonl,100,0.8431,57.88,76.92%,64.00%,53.57%,47.62%
+embedding_models,jina,corrected_simple_qwen25_3_1.jsonl,100,0.8407,63.32,76.92%,72.00%,60.71%,57.14%
+embedding_models,e5,corrected_simple_qwen25_3_1.jsonl,100,0.8165,52.72,69.23%,72.00%,35.71%,38.10%
+embedding_models,no_embedder,corrected_simple_qwen25_0_1.jsonl,100,0.8414,60.87,65.38%,68.00%,57.14%,57.14%
+embedding_models,no_embedder,corrected_simple_qwen25_g1_1.jsonl,100,0.8758,79.62,84.62%,88.00%,75.00%,76.19%
+embedding_models,bm25,corrected_simple_qwen25_3_1.jsonl,100,0.8215,58.42,73.08%,64.00%,46.43%,57.14%
+embedding_models,rag_hybrid,corrected_simple_qwen25_3_1.jsonl,100,0.8217,56.25,69.23%,68.00%,42.86%,61.90%

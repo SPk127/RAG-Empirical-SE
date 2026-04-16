@@ -1,0 +1,7 @@
+technic_type,technic_name,file_name,num_samples,parsing_errors,bleu,rougeL,semantic_sim
+pre_processors,querytrans,ans_trsdetail_qwen25_1_1.jsonl,20,0,0.0194,16.3219,87.0517
+pre_processors,querytrans,ans_trsdetail_qwen25_3_1.jsonl,20,0,0.0218,17.1021,87.6142
+pre_processors,querytrans,ans_trsdetail_qwen25_5_1.jsonl,20,0,0.0311,17.7684,87.6218
+pre_processors,querytrans,ans_trssimple_qwen25_1_1.jsonl,20,0,0.0162,15.7454,87.4221
+pre_processors,querytrans,ans_trssimple_qwen25_3_1.jsonl,20,0,0.018,16.3099,87.4988
+pre_processors,querytrans,ans_trssimple_qwen25_5_1.jsonl,19,0,0.0177,16.7173,87.1863

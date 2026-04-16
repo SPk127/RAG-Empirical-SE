@@ -1,0 +1,7 @@
+technic_type,technic_name,file_name,num_samples,parsing_errors,bleu,rougeL,semantic_sim
+post_processors,reranker,ans_bge_reranker_on_bge_qwen25_3_1.jsonl,100,0,0.1742,13.4255,83.6316
+post_processors,reranker,ans_bge_reranker_on_bm25_qwen25_3_1.jsonl,100,0,0.1611,13.2614,83.4516
+post_processors,reranker,ans_bge_reranker_on_sfr_qwen25_3_1.jsonl,100,0,0.2551,14.0691,83.9637
+post_processors,reranker,ans_qwen_reranker_on_bge_qwen25_3_1.jsonl,100,0,0.1833,13.3933,83.5069
+post_processors,reranker,ans_qwen_reranker_on_bm25_qwen25_3_1.jsonl,100,0,0.1703,13.4721,83.3785
+post_processors,reranker,ans_qwen_reranker_on_sfr_qwen25_3_1.jsonl,100,0,0.2557,14.0865,84.1014

@@ -1,0 +1,13 @@
+technic_type,technic_name,file_name,num_samples,codebleu,pass_rate_weighted_avg,pass_rate_syntax_error,pass_rate_reference_error,pass_rate_logic_error,pass_rate_multiple_error
+pre_processors,querytrans,corrected_golden_qwen25_1_1.jsonl,300,0.3981,75.15,73.33%,73.33%,78.67%,81.33%
+pre_processors,querytrans,corrected_golden_qwen25_3_1.jsonl,300,0.4724,75.88,74.67%,78.67%,80.00%,76.00%
+pre_processors,querytrans,corrected_golden_qwen25_5_1.jsonl,300,0.4861,74.91,73.33%,74.67%,82.67%,74.67%
+pre_processors,querytrans,corrected_original_qwen25_1_1.jsonl,300,0.4072,74.79,74.67%,76.00%,77.33%,78.67%
+pre_processors,querytrans,corrected_original_qwen25_3_1.jsonl,300,0.4632,76.24,74.67%,76.00%,81.33%,77.33%
+pre_processors,querytrans,corrected_original_qwen25_5_1.jsonl,300,0.4755,75.29,74.67%,73.33%,81.33%,77.33%
+pre_processors,querytrans,corrected_trsdetail_qwen25_1_1.jsonl,300,0.4401,74.79,72.00%,76.00%,76.00%,82.67%
+pre_processors,querytrans,corrected_trsdetail_qwen25_3_1.jsonl,300,0.4774,73.08,69.33%,76.00%,80.00%,76.00%
+pre_processors,querytrans,corrected_trsdetail_qwen25_5_1.jsonl,300,0.4602,73.32,72.00%,76.00%,77.33%,77.33%
+pre_processors,querytrans,corrected_trssimple_qwen25_1_1.jsonl,300,0.5457,69.93,70.67%,73.33%,74.67%,72.00%
+pre_processors,querytrans,corrected_trssimple_qwen25_3_1.jsonl,300,0.5665,69.44,73.33%,69.33%,76.00%,70.67%
+pre_processors,querytrans,corrected_trssimple_qwen25_5_1.jsonl,300,0.5635,70.72,76.00%,68.00%,77.33%,72.00%

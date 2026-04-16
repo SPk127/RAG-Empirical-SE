@@ -1,0 +1,11 @@
+technic_type,technic_name,file_name,num_problems,score,pass_rate
+embedding_models,sfr,pass@1_simple_qwen25_3_1.jsonl,100,15.4891,
+embedding_models,gte,pass@1_simple_qwen25_3_1.jsonl,100,17.1196,
+embedding_models,granite,pass@1_simple_qwen25_3_1.jsonl,100,16.8478,
+embedding_models,bge,pass@1_simple_qwen25_3_1.jsonl,100,14.9457,
+embedding_models,jina,pass@1_simple_qwen25_3_1.jsonl,99,20.1102,
+embedding_models,e5,pass@1_simple_qwen25_3_1.jsonl,100,18.7500,
+embedding_models,no_embedder,pass@1_simple_qwen25_0_1.jsonl,100,18.7500,
+embedding_models,no_embedder,pass@1_simple_qwen25_g1_1.jsonl,100,78.8043,
+embedding_models,bm25,pass@1_simple_qwen25_3_1.jsonl,100,20.1087,
+embedding_models,rag_hybrid,pass@1_simple_qwen25_3_1.jsonl,100,17.1196,

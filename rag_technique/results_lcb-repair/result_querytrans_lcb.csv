@@ -1,0 +1,5 @@
+technic_type,technic_name,file_name,num_samples,codebleu,pass_rate_weighted_avg,pass_rate_Variable_Misuse,pass_rate_Condition_Error,pass_rate_Computation_Error,pass_rate_Index/Range_Error
+pre_processors,querytrans,corrected_trsdetail-ds_qwen25_3_1.jsonl,100,0.8078,44.02,65.38%,60.00%,28.57%,38.10%
+pre_processors,querytrans,corrected_trsdetail-gpt4o_qwen25_3_1.jsonl,100,0.8269,52.72,73.08%,60.00%,42.86%,42.86%
+pre_processors,querytrans,corrected_trssimple-ds_qwen25_3_1.jsonl,100,0.8142,54.08,80.77%,56.00%,39.29%,52.38%
+pre_processors,querytrans,corrected_trssimple-gpt4o_qwen25_3_1.jsonl,100,0.8225,54.89,73.08%,68.00%,46.43%,42.86%

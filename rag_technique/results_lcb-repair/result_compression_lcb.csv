@@ -1,0 +1,17 @@
+technic_type,technic_name,file_name,num_samples,codebleu,pass_rate_weighted_avg,pass_rate_Variable_Misuse,pass_rate_Condition_Error,pass_rate_Computation_Error,pass_rate_Index/Range_Error
+post_processors,compression,corrected_llmlingua2_qwen25_16000_1.jsonl,100,0.8352,51.90,76.92%,64.00%,39.29%,47.62%
+post_processors,compression,corrected_llmlingua2_qwen25_2000_1.jsonl,100,0.8346,49.46,65.38%,60.00%,39.29%,47.62%
+post_processors,compression,corrected_llmlingua2_qwen25_4000_1.jsonl,100,0.8220,54.62,76.92%,60.00%,46.43%,42.86%
+post_processors,compression,corrected_llmlingua2_qwen25_8000_1.jsonl,100,0.8347,53.80,69.23%,68.00%,42.86%,42.86%
+post_processors,compression,corrected_recomp-bge-reranker_qwen25_10_1.jsonl,100,0.8184,53.26,61.54%,60.00%,46.43%,47.62%
+post_processors,compression,corrected_recomp-bge-reranker_qwen25_20_1.jsonl,100,0.7925,51.09,57.69%,60.00%,42.86%,47.62%
+post_processors,compression,corrected_recomp-bge-reranker_qwen25_40_1.jsonl,100,0.8021,54.89,69.23%,64.00%,42.86%,52.38%
+post_processors,compression,corrected_recomp-bge-reranker_qwen25_80_1.jsonl,100,0.8212,54.35,65.38%,60.00%,50.00%,47.62%
+post_processors,compression,corrected_recomp-gte_qwen25_10_1.jsonl,100,0.8097,56.79,65.38%,56.00%,50.00%,61.90%
+post_processors,compression,corrected_recomp-gte_qwen25_20_1.jsonl,100,0.8210,56.79,65.38%,60.00%,46.43%,57.14%
+post_processors,compression,corrected_recomp-gte_qwen25_40_1.jsonl,100,0.8016,57.88,73.08%,68.00%,42.86%,57.14%
+post_processors,compression,corrected_recomp-gte_qwen25_80_1.jsonl,100,0.7832,50.54,61.54%,60.00%,42.86%,47.62%
+post_processors,compression,corrected_recomp-sfr_qwen25_10_1.jsonl,100,0.8185,55.71,65.38%,60.00%,42.86%,57.14%
+post_processors,compression,corrected_recomp-sfr_qwen25_20_1.jsonl,100,0.8042,56.52,65.38%,56.00%,53.57%,57.14%
+post_processors,compression,corrected_recomp-sfr_qwen25_40_1.jsonl,100,0.7840,56.52,69.23%,72.00%,50.00%,52.38%
+post_processors,compression,corrected_recomp-sfr_qwen25_80_1.jsonl,100,0.7965,57.88,76.92%,72.00%,50.00%,52.38%

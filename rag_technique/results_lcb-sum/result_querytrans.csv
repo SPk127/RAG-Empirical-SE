@@ -1,0 +1,5 @@
+technic_type,technic_name,file_name,num_samples,parsing_errors,bleu,rougeL,semantic_sim
+pre_processors,querytrans,ans_trsdetail-ds_qwen25_3_1.jsonl,100,0,0.2377,14.056,84.0057
+pre_processors,querytrans,ans_trsdetail-gpt4o_qwen25_3_1.jsonl,100,0,0.1802,13.6694,84.1121
+pre_processors,querytrans,ans_trssimple-ds_qwen25_3_1.jsonl,99,0,0.2366,13.6263,83.7199
+pre_processors,querytrans,ans_trssimple-gpt4o_qwen25_3_1.jsonl,100,0,0.1737,13.0382,83.3432

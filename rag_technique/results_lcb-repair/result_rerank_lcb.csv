@@ -1,0 +1,7 @@
+technic_type,technic_name,file_name,num_samples,codebleu,pass_rate_weighted_avg,pass_rate_Variable_Misuse,pass_rate_Condition_Error,pass_rate_Computation_Error,pass_rate_Index/Range_Error
+post_processors,reranker,corrected_bge_reranker_on_bge_qwen25_3_1.jsonl,100,0.8344,55.98,69.23%,64.00%,50.00%,52.38%
+post_processors,reranker,corrected_bge_reranker_on_bm25_qwen25_3_1.jsonl,100,0.8238,52.45,69.23%,60.00%,46.43%,42.86%
+post_processors,reranker,corrected_bge_reranker_on_gte_qwen25_3_1.jsonl,100,0.8158,56.25,65.38%,68.00%,42.86%,47.62%
+post_processors,reranker,corrected_qwen_reranker_on_bge_qwen25_3_1.jsonl,100,0.8302,51.90,69.23%,56.00%,50.00%,38.10%
+post_processors,reranker,corrected_qwen_reranker_on_bm25_qwen25_3_1.jsonl,100,0.8232,48.37,65.38%,52.00%,46.43%,42.86%
+post_processors,reranker,corrected_qwen_reranker_on_gte_qwen25_3_1.jsonl,100,0.8217,57.88,73.08%,64.00%,46.43%,52.38%

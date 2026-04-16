@@ -1,0 +1,291 @@
+{
+    "corpus_config": {
+        "python_api": {
+            "corpus_path": "dataset/corpus/code_api/python_api.jsonl",
+            "type": "jsonl",
+            "id_field": "doc_id",
+            "text_fields": [
+                "doc_id",
+                "doc_content"
+            ]
+        },
+        "stackoverflow": {
+            "corpus_path": "dataset/corpus/stackoverflow/so_py/filtered_data_3",
+            "type": "dataset",
+            "id_field": "Id",
+            "text_fields": [
+                "Body",
+                "Title"
+            ]
+        },
+        "code_contest_py": {
+            "corpus_path": "dataset/corpus/code_contest/code_contests_py_10",
+            "type": "dataset",
+            "id_field": "cf_contest_id",
+            "text_fields": [
+                "description",
+                "solution"
+            ],
+            "tag_field": "cf_tags"
+        },
+        "leecode": {
+            "corpus_path": "dataset/corpus/leecode/leecode.jsonl",
+            "type": "jsonl",
+            "id_field": "question_id",
+            "text_fields": [
+                "question_title",
+                "completion"
+            ],
+            "tag_field": "tags"
+        },
+        "code_search_net": {
+            "corpus_path": "dataset/corpus/code_search_net/CodeSearchNet.jsonl",
+            "type": "jsonl",
+            "id_field": "id",
+            "text_fields": [
+                "docstring",
+                "code"
+            ]
+        }
+    },
+    "pre_processors": {
+        "querytrans": {
+            "base_dir_prefix": "rag_technique/querytrans/answers",
+            "processor_types": [
+                "trssimple",
+                "trsdetail"
+            ]
+        }
+    },
+    "post_processors": {
+        "reranker": {
+            "base_dir_prefix": "rag_technique/rerank/answers",
+            "model": {
+                "bge_reranker": {
+                    "model_identifier": "BAAI/bge-reranker-v2-m3",
+                    "type": "sequence_classification"
+                },
+                "qwen_reranker": {
+                    "model_identifier": "Qwen/Qwen3-Reranker-0.6B",
+                    "type": "causal_lm"
+                }
+            }
+        },
+        "compression": {
+            "base_dir_prefix": "rag_technique/compression/answers",
+            "recomp": {
+                "ranking_models": [
+                    "bge_reranker",
+                    "sfr",
+                    "gte"
+                ],
+                "compression_model": "frontier_llm"
+            },
+            "llmlingua": {
+                "methods": {
+                    "llmlingua2": {
+                        "model_identifier": "microsoft/llmlingua-2-xlm-roberta-large-meetingbank",
+                        "rank_method": "default"
+                    }
+                }
+            }
+        }
+    },
+    "embedding_models": {
+        "sfr": {
+            "embedding_provider": "sentence_transformer",
+            "embedding_model_identifier": "Salesforce/SFR-Embedding-Code-400M_R",
+            "base_dir_prefix": "rag_technique/sfr_em_code_400m/answers",
+            "batch_size": 64,
+            "trust_remote_code": true,
+            "cuda_device": "0"
+        },
+        "gte": {
+            "embedding_provider": "sentence_transformer",
+            "embedding_model_identifier": "Alibaba-NLP/gte-multilingual-base",
+            "base_dir_prefix": "rag_technique/gte_multilingual_base/answers",
+            "batch_size": 64,
+            "trust_remote_code": true,
+            "cuda_device": "0"
+        },
+        "granite": {
+            "embedding_provider": "sentence_transformer",
+            "embedding_model_identifier": "ibm-granite/granite-embedding-278m-multilingual",
+            "base_dir_prefix": "rag_technique/granite_em_278_multi/answers",
+            "batch_size": 128,
+            "trust_remote_code": false,
+            "cuda_device": "0"
+        },
+        "bge": {
+            "embedding_provider": "ollama",
+            "embedding_model_identifier": "bge-m3:latest",
+            "base_dir_prefix": "rag_technique/bge_m3/answers",
+            "batch_size": 64,
+            "trust_remote_code": false,
+            "cuda_device": "0"
+        },
+        "jina": {
+            "embedding_provider": "ollama",
+            "embedding_model_identifier": "unclemusclez/jina-embeddings-v2-base-code:latest",
+            "base_dir_prefix": "rag_technique/jina_em_v2_base_code/answers",
+            "batch_size": 64,
+            "trust_remote_code": false,
+            "cuda_device": "0"
+        },
+        "e5": {
+            "embedding_provider": "sentence_transformer",
+            "embedding_model_identifier": "intfloat/multilingual-e5-small",
+            "base_dir_prefix": "rag_technique/multilingual_e5_small/answers",
+            "batch_size": 256,
+            "trust_remote_code": false,
+            "cuda_device": "0"
+        },
+        "no_embedder": {
+            "base_dir_prefix": "rag_technique/no_embedder/answers"
+        },
+        "bm25": {
+            "base_dir_prefix": "rag_technique/bm25/answers"
+        },
+        "rag_hybrid": {
+            "base_dir_prefix": "rag_technique/rag_hybrid/answers"
+        }
+    },
+    "llm_models": {
+        "deepseek_v3": {
+            "provider": "siliconflow",
+            "model_identifier": "Pro/deepseek-ai/DeepSeek-V3",
+            "name_simplify": "ds"
+        },
+        "qwen25": {
+            "provider": "siliconflow",
+            "model_identifier": "Qwen/Qwen2.5-32B-Instruct",
+            "name_simplify": "qwen25"
+        },
+        "qwen25_code": {
+            "provider": "siliconflow",
+            "model_identifier": "Qwen/Qwen2.5-Coder-32B-Instruct",
+            "name_simplify": "qwen25c"
+        },
+        "llama3.3:70b": {
+            "provider": "ollama",
+            "model_identifier": "llama3.3:70b",
+            "name_simplify": "llama33"
+        },
+        "phi4:14b": {
+            "provider": "ollama",
+            "model_identifier": "phi4:14b",
+            "name_simplify": "phi4"
+        },
+        "gpt-4o": {
+            "provider": "openai_compatible",
+            "model_identifier": "gpt-4o",
+            "name_simplify": "gpt4o"
+        }
+    },
+    "llm_providers": {
+        "ollama": {
+            "api_url": "http://localhost:11434/api/generate"
+        },
+        "siliconflow": {
+            "api_url": "https://api.siliconflow.cn/v1/chat/completions",
+            "api_key": "YOUR_SILICONFLOW_API_KEY"
+        },
+        "openai_compatible": {
+            "api_url": "https://api.openai.com/v1",
+            "api_key": "YOUR_OPENAI_API_KEY"
+        }
+    },
+    "datasets": {
+        "apps": {
+            "path": "dataset/code_gen/apps.jsonl",
+            "dir_suffix": "apps_gen",
+            "output_file_suffix": "apps",
+            "query_field": [
+                "question"
+            ],
+            "id_field": "problem_id"
+        },
+        "livecodebench-gen": {
+            "path": "dataset/code_gen/lcb.jsonl",
+            "dir_suffix": "lcb_gen",
+            "output_file_suffix": "lcb",
+            "query_field": [
+                "title",
+                "content"
+            ],
+            "id_field": "id"
+        },
+        "codexglue": {
+            "path": "dataset/code_sum/CodeXGLUE_100.jsonl",
+            "dir_suffix": "codexglue_sum",
+            "output_file_suffix": "codexglue",
+            "query_field": [
+                "code"
+            ],
+            "id_field": "id"
+        },
+        "codexglue_obf": {
+            "path": "dataset/code_sum/CodeXGLUE_obfuscated.jsonl",
+            "dir_suffix": "codexglue_obf_sum",
+            "output_file_suffix": "codexglue-obf",
+            "query_field": [
+                "code"
+            ],
+            "id_field": "id"
+        },
+        "livecodebench-sum": {
+            "path": "dataset/code_sum/lcb.jsonl",
+            "dir_suffix": "lcb_sum",
+            "output_file_suffix": "lcb",
+            "query_field": [
+                "solution"
+            ],
+            "id_field": "id"
+        },
+        "livecodebench-sum-obf": {
+            "path": "dataset/code_sum/lcb_obfuscated.jsonl",
+            "dir_suffix": "lcb-obf_sum",
+            "output_file_suffix": "lcb-obf",
+            "query_field": [
+                "solution"
+            ],
+            "id_field": "id"
+        },
+        "humanevalpack": {
+            "path": "dataset/code_repair/humanevalpack.jsonl",
+            "dir_suffix": "humanevalpack_repair",
+            "output_file_suffix": "humanevalpack",
+            "query_field": [
+                "declaration",
+                "buggy_solution",
+                "docstring"
+            ],
+            "id_field": "task_id"
+        },
+        "debugbench": {
+            "path": "dataset/code_repair/DebugBench.jsonl",
+            "dir_suffix": "debugbench_repair",
+            "output_file_suffix": "debugbench",
+            "query_field": [
+                "question",
+                "buggy_code",
+                "category"
+            ],
+            "id_field": "id"
+        },
+        "livecodebench-repair": {
+            "path": "dataset/code_repair/lcb_buggy.jsonl",
+            "dir_suffix": "lcb_repair",
+            "output_file_suffix": "lcb",
+            "query_field": [
+                "code_content",
+                "buggy_code",
+                "bug_category"
+            ],
+            "id_field": "id"
+        }
+    },
+    "empirical_rules": {
+        "path": "Rag_Class/EmpiricalRules.md"
+    }
+}

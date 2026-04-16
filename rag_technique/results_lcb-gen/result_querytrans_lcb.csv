@@ -1,0 +1,9 @@
+technic_type,technic_name,file_name,num_problems,score,pass_rate
+pre_processors,querytrans,pass@1_golden-ds_qwen25_3_1.jsonl,100,62.7717,
+pre_processors,querytrans,pass@1_golden-gpt4o_qwen25_3_1.jsonl,100,38.3152,
+pre_processors,querytrans,pass@1_original-ds_qwen25_3_1.jsonl,99,24.2424,
+pre_processors,querytrans,pass@1_original-gpt4o_qwen25_3_1.jsonl,100,18.2065,
+pre_processors,querytrans,pass@1_trsdetail-ds_qwen25_3_1.jsonl,100,13.8587,
+pre_processors,querytrans,pass@1_trsdetail-gpt4o_qwen25_3_1.jsonl,100,12.2283,
+pre_processors,querytrans,pass@1_trssimple-ds_qwen25_3_1.jsonl,100,14.4022,
+pre_processors,querytrans,pass@1_trssimple-gpt4o_qwen25_3_1.jsonl,100,14.9457,

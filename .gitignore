@@ -1,0 +1,53 @@
+# Ignore .env files
+.env
+*.env
+
+# Ignore files/directories containing "test", "old", or "tmp" in their names
+*test*
+*Test*
+*TEST*
+*_old*
+*_Old*
+*_OLD*
+*tmp*
+*Tmp*
+*TMP*
+
+# Ignore log files
+*log*
+
+# Ignore large embedding/index files
+doc_ids.json
+embeddings.npy
+bm25_model.pkl
+
+# Ignore datasets (allow compressed archives)
+dataset/code_gen/**
+dataset/code_repair/**
+dataset/code_sum/**
+
+!dataset/code_gen/**/*.xz
+!dataset/code_repair/**/*.xz
+!dataset/code_sum/**/*.xz
+
+# Ignore corpus and method_git directories
+dataset/corpus
+method_git
+
+# Ignore build artifacts
+build/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter checkpoint directories
+.ipynb_checkpoints/
+
+# Answer archives and large output files
+answers_archive/
+*.tar.gz
+*.tar.xz
